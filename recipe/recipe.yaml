@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: basedpyright
-  version: "1.40.2"
+  version: "1.40.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/basedpyright-${{ version }}.tar.gz
-  sha256: d4db36d095230379acc66c7e5fba7e4b50ca902f6e803d696782dd031cb8d7d7
+  sha256: f8edcf70d7b0b22c2d15a0adf93fc5638b321b56fce9edb4514132c20cccc07b
   patches:
     - patches/use-system-pnpm.patch
 
