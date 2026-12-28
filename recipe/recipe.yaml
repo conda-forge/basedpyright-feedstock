@@ -42,6 +42,9 @@ tests:
   - python:
       imports:
         - basedpyright
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
   - requirements:
       run:
         - python ${{ python_min }}.*
